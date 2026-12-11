@@ -1,0 +1,16 @@
+# Saltgrass Bay Resort & Spa
+
+> Family-run resort on a cliff above Om Beach in Gokarna, Karnataka, India. Opened in November 2019 by the Naik family, who have lived in Gokarna for four generations. A private 120-step cliff path leads to Om Beach in about five minutes.
+
+<!-- EDITOR: llms.txt is an emerging, optional convention that gives AI tools a plain-text summary of the site. Keep it in step with the pages and replace example.com with the live domain. -->
+
+## Pages
+- [Home](https://www.example.com/): overview, dining, spa and experiences, location, policies, FAQs
+- [Rooms & Suites](https://www.example.com/rooms): Garden View Rooms, Sea Breeze Rooms, Tide Pool Suites, comparison and room FAQs
+
+## Key facts
+- Rooms: 18 Garden View Rooms (28 sq m, queen or twin beds, garden-facing sit-out, sleeps 2 adults + 1 child); 12 Sea Breeze Rooms (344 sq ft, king bed, private balcony facing the sea, bathtub, espresso machine, sleeps 2 adults + 1 child); 4 Tide Pool Suites (58 sq m, king bed, separate living area, large deck, private plunge pool, butler on request, sleeps 2 adults + 2 children)
+- Dining: Driftwood (all-day, multi-cuisine, sea-facing deck, coastal Karnataka dishes; breakfast 7:30-10:30 AM, lunch 12:30-3:00 PM, dinner 7:00-10:30 PM); The Crow's Nest (upper-deck sunset bar, 4:00-11:00 PM); in-room dining 7:00 AM-10:30 PM
+- Facilities: cliff-edge infinity pool; Saltwater Spa (Ayurvedic and international massages, couples' room, steam room); complimentary group yoga daily at 7:00 AM; guided beach-hopping trek (seasonal); sunset dolphin-spotting boat rides October to May, weather permitting; Thursday cooking demo; bonfire nights in season
+- Getting there: Goa Dabolim Airport about 140 km (3.5 hours, chargeable pickup); Gokarna Road railway station 9 km (20 minutes); Gokarna town and Mahabaleshwar Temple 6 km; near Kudle, Half Moon and Paradise beaches
+- Policies: check-in 2:00 PM, check-out 11:00 AM, early check-in from noon when ready; children under 6 stay free using existing bedding; no pets; non-smoking except designated deck areas; free Wi-Fi; on-site parking; doctor on call

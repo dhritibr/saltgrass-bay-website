@@ -1,0 +1,21 @@
+# EDITOR: replace example.com with the live domain.
+# AI search crawlers are allowed on purpose, so answer engines can read and cite the site.
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml
